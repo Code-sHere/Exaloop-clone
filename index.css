@@ -1,0 +1,516 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+.main {
+    width: 100%;
+    margin: auto;
+    background-color: black;
+    color: whitesmoke;
+    background: black;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.hamburger {
+    overflow: hidden;
+    background-color: black;
+    position: block;
+    transition: 1s;
+}
+
+.hamburger .my-links {
+    display: none; 
+}
+.hamburger a {
+    float: left;
+    color: white;
+    padding: 14px 65px;
+    text-decoration: none;
+    font-size: 25px;
+}
+.hamburger a.icon {
+    float: right;
+}
+.hamburger a:hover {
+    background: -webkit-linear-gradient(#22c1c3, #fdbb2d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: 1s;
+}
+.active-link {
+    background-color: #04AA6D;
+    color: white;
+}
+.content{
+    display: flex;
+    align-items:center;
+    margin-top: 80px;
+    justify-content: center;
+}
+.main-text {
+    color: white;
+    height: 400px;
+    width: 60%;
+    font-size: 35px;
+    font-family: sans-serif;
+}
+h1{
+    font-size: 72px;
+    background: -webkit-linear-gradient(#22c1c3, #fdbb2d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.main-text p {
+    color: white;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+.main-text a.btn {
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 10px 0; 
+    text-decoration: none;
+    font-family: sans-serif;
+    background-color: black;
+    background:  linear-gradient(to left bottom, #d16ba5, #c777b9, #ba83ca, #aa8fd8, #9a9ae1, #8aa7ec, #79b3f4, #69bff8, #52cffe, #41dfff, #46eefa, #5ffbf1);
+    border-radius: 25px; 
+    color: white;
+    display: inline-block;
+    border: solid 1.5px #22c1c3;
+}
+.main-text a.btn:hover{
+    transform: scale(1.1);
+    color: #fff;
+    text-decoration: none;
+    transition: 1s;
+}
+.image{
+    height: 250px;
+    width: 20%;
+    display: inline-flex;
+    justify-content: right;
+    padding-right: 70px;
+    margin-top: 60px;
+    opacity: 0.6;
+}
+footer{
+    height: 300px;
+    width: 100%;
+    background-color: black;
+    position: relative;
+
+}
+.foo-main .mylinks{
+    display: none;
+}
+.foo-main .active{
+    float: left;
+    margin-right: -100px;
+}
+.foo-main a{
+    float: right;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 25px;
+}
+.fo-content{
+    display: flex;
+    position: relative;
+}
+.fo-main-text p{
+    color: white;
+    height: 100px;
+    width: 70%;
+    
+    font-size: 18px;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+.foo-main .social-icons{
+    color: whitesmoke;
+    width: 4rem;
+    display: flex;
+    position: relative;
+    height: 4rem;
+}
+.third-desc-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   
+}
+.third-left{
+    height: 100%;
+    width: 45%;
+    padding-right: 20px;
+    & h2{
+        display: flex;
+        align-items: center;
+        font-size: 24px;
+        margin-left: 20px;
+        vertical-align: middle;
+        margin: 20px 0px;
+        font-family: 'monospace';
+        font-weight: 100;
+
+        & img{
+            height: 30px; 
+        }
+    }
+    & P{
+        font-family: 'arial';
+        font-size: 1.4vw;
+        margin-left: 15PX;
+        font-weight: 100;
+        letter-spacing: 0.7px;
+        line-height: 100%;
+        
+    }
+    & ul{
+        margin: 30px auto;
+        list-style: none;
+        border-bottom: 1px solid var(--grid-and-lines-charts);
+    }
+    & ul li h3{
+        display: flex;
+        align-items: center;
+        font-family: 'Arial';
+        font-weight: 100;
+        font-size: 1rem;
+        margin-left: 20px;
+        padding: 15px 0px;
+        border-top: 1px solid var(--grid-and-lines-charts);
+        border-bottom: 1px solid  transparent;
+        transition: .4s;
+        cursor: pointer;
+        text-transform: uppercase;
+        
+        & img{
+            margin: 0px 4px;
+            display: none;
+        }
+        &:hover img{
+            display: inline;
+        }
+    } 
+}
+.pro{
+    text-decoration: none;
+    display: flex;
+    border: solid 2px skyblue;
+    width: 90px;
+    font-size: 16px;
+    height: 30px;
+    padding-bottom: 20px;
+    padding: 1px;
+    margin-left: 100px;
+    margin-top: 120px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.ne{
+    text-decoration: none;
+    display: flex;
+    font-family: sans-serif;
+    padding-top: 15px;
+    font-size: 55px;
+    margin-left: 100px;
+    padding-bottom: 100px;
+}
+.ne p{
+    border-bottom: solid 3px dimgray;
+}
+.pages{
+    background: black;
+    padding: 10px;
+    padding-bottom: 10px;
+}
+.box{
+    height: 100%;
+    width:50%;
+    border: solid 1px greenyellow;
+    box-shadow: 2px 2px 2px 2px greenyellow;
+    overflow: hidden;
+    color: whitesmoke;
+    margin: 50px ;
+    border-radius: 20px;
+    margin-left: 25%;
+    background-color: black;
+}
+.desc-head{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    padding-left: 70px;
+    padding: 20px 0;
+    box-shadow: 2px 2px 2px 2px greenyellow;
+    border-bottom: 1px solid greenyellow;
+}
+.desc-head h3{
+        letter-spacing: 1px;
+        font-family: sans-serif;
+        font-weight: 300;
+        font-size: 20px; 
+        color: whitesmoke;
+        margin-left: 0px;
+    }
+.desc-head img{
+    width: 20%;
+}
+
+.url{
+    margin: 50px auto;
+    padding: 20px 1vw;
+    position: relative;
+    width: 500px;
+    border-radius: 9px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    border: solid 1px greenyellow;
+    position: relative;
+    box-shadow: 2px 2px 2px 2px greenyellow;
+}
+.url p {
+    font-family: sans-serif;
+    font-size: 1.3w;
+    letter-spacing: 1px;
+    color: whitesmoke;
+}
+.url span{
+    padding: 7px 10px;
+    background-color: greenyellow;
+    color: #000;
+    position: absolute;
+    border-radius: 5px;
+    cursor: pointer;
+    right: 1vw;
+}
+.detailee{
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    margin-left: 420px;
+    list-style: none;
+    font-size: 22px;
+    font-weight: 70;
+    letter-spacing: 1pxs;
+    font-family: sans-serif;
+    border-left: 1px solid greenyellow;
+    box-shadow: 2px greenyellow;
+    padding-left: 35px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    color: white;
+}
+.detailee h3{
+    padding-bottom: 15px;
+}
+.read{
+    display: flex;
+    margin-right: 30px;
+}
+button{
+    border-radius: 40px;
+    font-size: 13px;
+    margin-left: 50%;
+    background: black;
+    border: solid 2px greenyellow;
+    color: greenyellow;
+    margin-right: 25px;
+    padding: 10px 20px;
+}
+button:hover{
+    color: black;
+    background: greenyellow;
+    transition: 0.6s;
+}
+.git{
+    font-size: 25px;
+    font-family:sans-serif;
+    color: white;
+}
+.git:hover{
+    color: greenyellow;
+}
+.uniquetext{
+    width: 100%;
+    display: flex;
+    height: 300px;
+    align-items: center;
+}
+.uniquetext h2 p{
+    font-size: 2.25rem;
+    line-height: 140%;
+    letter-spacing: 2px;
+    margin-right: 25%;
+    font-family: Uncutsans Variable, Arial;
+}
+.teximg{
+    margin-left: 50px;
+    padding: 10px 10px ;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+.boxses{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.boxses h3{
+    font-size: 1.9rem;
+    font-weight: 200;
+    margin-bottom: 30px;
+}
+.box1, .box2, .box3{
+    height: 300px;
+    border-radius: 10px;
+    width: 100%;
+    border: solid 2px greenyellow;
+    justify-content: space-between;
+    margin: 150px 10px;
+    align-items: center;
+    padding: 40px 30px;
+    margin-top: 80px;
+}
+.box1, .box2, .box3 p{
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    word-spacing: 1.5px;
+}
+.box1{
+    margin-left: 100px;
+}
+.box3{
+    margin-right: 100px;
+}
+.test p{
+    border: solid 1px skyblue;
+    width: 9%;
+    color: black;
+    border-radius: 7px;
+    text-align: center;
+    margin: 8px;
+    margin-left: 100px;
+    margin-top: 30px;
+    font-size: 23px;
+    align-items: center;
+}
+.test h3{
+    margin-left: 100px;
+    margin-top: 5px;
+    font-size: 45px;
+    font-weight: 80;
+    font-family: arial, sans-serif;
+    word-spacing: 2px;
+}
+
+.btbox{
+    width: 100%;
+    height: 100%;
+    background: black;
+    display: flex;
+}
+.test-box{
+    background: black;
+}
+.bt{
+    background: black;
+    padding: 15px 15px;
+    padding-bottom: 70px;
+}
+.test-box p{
+    border: solid 1px greenyellow;
+    width: 10%;
+    color: black;
+    border-radius: 7px;
+    text-decoration: none;
+    text-align: center;
+    margin: 10px;
+    padding: 5px 2px;
+    background: black;
+    color: white;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left: 45%;
+}
+.test-box h3{
+    margin-left: 41%;
+    font-size: 45px;
+    color: white;
+    text-decoration: none;
+    font-weight: 100;
+    margin-top: 5px;
+    word-spacing: 2px ;
+}
+.btbox1, .btbox2{
+    height: 300px;
+    border-radius: 10px;
+    width: 100%;
+    border: solid 2px greenyellow;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    align-items: center;
+    padding: 40px 30px;
+    margin-top: 80px;
+}
+.btbox1 img{
+    margin-left: 43%;
+    background: black;
+}
+.btbox2 img{
+    margin-left: 43%;
+    background: black;
+}
+.btbox1{
+    margin-left: 250px;
+    background: black;
+}
+.btbox2{
+    margin-right: 250px;
+    margin-left: 20px;
+    background: black;
+}
+.btbox1 h3{
+    margin-left: 85px;
+    text-decoration: none;
+    font-weight: 100;
+    font-size: 35px;
+    word-spacing: 2px;
+    margin-top: 20px;
+    color: white;
+    margin-bottom: 20px;
+}
+.btbox2 h3{
+    margin-left: 115px;
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: 100;
+    color: white;
+    word-spacing: 2px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.btbox1, .btbox2 p{
+    font-size: 19px;
+    color: whitesmoke;
+}
+.bt a{
+    list-style: none;
+    text-decoration: none;
+    color: whitesmoke;
+    margin-left: 43%;
+    font-size: 25px;
+}
+.bt a:hover{
+    color: greenyellow;
+    transition: 1s;
+}
